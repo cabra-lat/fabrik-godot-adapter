@@ -104,7 +104,7 @@ jobs:
         with:
           compiler: gcc
           version: ${{ runner.os == 'macOS' && '12' || 'latest' }}
-      - uses: fortran-lang/setup-fpm@v10
+      - uses: fortran-lang/setup-fpm@v12
         # fpm v0.13.0 publishes linux-x86_64, macos-arm64, macos-x86_64 and
         # windows-x86_64. There is no linux-arm64 asset, and the release zip is
         # the source repo with no bootstrap recipe, so the action cannot work on
